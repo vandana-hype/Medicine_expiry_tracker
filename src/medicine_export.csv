@@ -1,0 +1,12 @@
+ID,Name,Manufacturer,BatchNo,ExpiryDate,Quantity,Price
+1,abcMed,abc company,A7856,2025-11-12,12,1.2
+5,Azithromycin 250mg,Zydus Cadila,AZ345,2025-11-15,15,60.0
+10,Disprin,Reckitt,BSAY65,2025-11-18,10,15.0
+3,Amoxicillin 500mg,Sun Pharma,A9876,2025-11-25,20,50.0
+9,Calpol 500mg,GSK,CAl09,2025-11-28,20,30.0
+4,Dolo 650,Micro Labs,D5478,2025-12-01,25,40.0
+11,Cough Syrup (Benadryl),Johnson&Johnson,B555,2025-12-05,12,85.0
+2,Paracetamol 650,Cipla Ltd,P1234,2025-12-10,30,35.5
+7,metformin 500mg ,Lupin,M2332,2025-12-20,50,55.0
+8,Pantoprazole 40mg,Dr.Reddy's,P876,2026-01-10,35,42.0
+6,Citirizine ,Mankind Pharma,CA674,2026-02-10,40,25.0
